@@ -80,6 +80,7 @@ I build things across the stack — **AI agents, web apps, Android mods, network
 | **[san-andreas-roblox-map](https://github.com/ant4ricksh/san-andreas-roblox-map)** 🗺️ | GTA San Andreas exterior rebuilt for Roblox — 229 roads, 1,753 buildings, fixed & connected | Roblox · Lua |
 | **[chatbot](https://github.com/ant4ricksh/chatbot)** 💬 | Antaricksh's AI — dark glass web chatbot, Express + Google Gemini, live on Vercel + Render | JavaScript · Express · Gemini |
 | **[Antaricks_nemo](https://github.com/ant4ricksh/Antaricks_nemo)** 🐠 | AI chatbot powered by NVIDIA Nemotron via NVIDIA's OpenAI-compatible API | JavaScript · Express · NVIDIA |
+| **[Album Play](https://github.com/ant4ricksh/album-play)** 🎬 | Paste a video/album link, preview in-page and download — clean glass UI, HLS/DASH, embedded players. [Live](https://alplay.vercel.app) | TypeScript · React · Vercel |
 | **[GitPet](https://github.com/ant4ricksh/GitPet)** 🐱 | Virtual pixel kitten that grows with your GitHub commits — 10 XP per commit, evolutions up to a crown. [Play it live](https://ant4ricksh.github.io/GitPet/) | JavaScript · Canvas · GitHub API |
 | **TeachLens** 🎓 | Hackathon STEM platform — AI lesson player, grounded doubts, quiz grading | AI · Web · Team of 5 |
 | **Ron** 🤖 | Personal Chrome AI assistant — Groq + fallback, tab reading, docs, dictation | Chrome Extension · Groq |
